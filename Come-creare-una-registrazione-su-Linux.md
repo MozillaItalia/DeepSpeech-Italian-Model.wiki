@@ -1,3 +1,4 @@
+Il modello ha bisogno di una registrazione in formato .wav con un canale (monostereo) Signed 16 Big Endian campionato a 16kHz per funzionare.   
 Per registrare un audio usando il pc e Linux potete usare questo script bash (bisogna avere installato arecord e sox):
 ```
 #! /bin/bash
