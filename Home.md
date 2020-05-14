@@ -8,3 +8,6 @@ La documentazione dettagliata su deepspeech si trova qui: https://deepspeech.rea
 * [Python Integrazione tra Deepspeech e TTS](https://github.com/MozillaItalia/DeepSpeech-Italian-Model/wiki/Python-Integrazione-tra-Deepspeech-e-TTS)  
 
 **Utilizzo su Windows**
+
+
+**Utilizzo su Mac**
