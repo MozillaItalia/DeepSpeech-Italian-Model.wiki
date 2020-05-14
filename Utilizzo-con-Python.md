@@ -43,3 +43,27 @@ text = model.stt(data16)
 print(text)
 ```
 ## Streaming
+Apri la sessione streaming
+```
+sess = model.createStream()
+```
+Passa ripetutamente blocchi di buffer vocali
+```
+buffer_len = len(buffer)
+offset = 0
+batch_size = 16384
+text = ''
+while offset < buffer_len:
+    end_offset = offset + batch_size
+    chunk = buffer[offset:end_offset]
+    data16 = np.frombuffer(chunk, dtype=np.int16)
+    model.feedAudioContent(sess, data16)
+    text = model.intermediateDecode(sess)
+    print(text)
+    offset = end_offset
+```
+Chiudi la sessione ed ottieni il testo finale
+```
+text = model.finishStream(sess)
+print(text)
+```
