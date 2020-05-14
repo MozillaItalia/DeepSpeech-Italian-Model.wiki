@@ -3,6 +3,6 @@ La documentazione dettagliata su deepspeech si trova qui: https://deepspeech.rea
 
 **Utilizzo su Linux**
 * [Creare registrazione](https://github.com/MozillaItalia/DeepSpeech-Italian-Model/wiki/Come-creare-una-registrazione-su-Linux)
-* [Python API utilizzando file audio](https://github.com/MozillaItalia/DeepSpeech-Italian-Model/wiki/Utilizzo-con-Python)
+* [Python API utilizzando file audio](https://github.com/MozillaItalia/DeepSpeech-Italian-Model/wiki/Python-API-utilizzando-file-audio)
 
 **Utilizzo su Windows**
