@@ -42,3 +42,4 @@ Ottieni il testo dal modello
 text = model.stt(data16)
 print(text)
 ```
+## Streaming
