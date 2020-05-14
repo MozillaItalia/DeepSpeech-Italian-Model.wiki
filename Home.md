@@ -1,4 +1,4 @@
-Qui troverete più informazioni su come utilizzare il modello.
+Qui troverete più informazioni su come utilizzare il modello.  
 Qui troverete la documentazione dettagliata su deepspeech: https://deepspeech.readthedocs.io/en/v0.7.0/
 
 **Utilizzo su Linux**
