@@ -8,3 +8,9 @@ sox test.au test.wav
 rm test.au
 ```
 Il penultimo argomento è la durata della registrazione.
+
+Per rendere lo script eseguibile e lanciarlo:
+```
+chmod +x filename.sh
+./filename.sh
+```
