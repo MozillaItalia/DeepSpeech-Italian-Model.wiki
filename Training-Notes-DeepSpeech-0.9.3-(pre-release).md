@@ -26,7 +26,7 @@
     see this: https://gitlab.com/Jaco-Assistant/Scribosermo/-/tree/master/preprocessing#download-and-prepare-noise-data
 	
     
-# Training Pure Model With Data Augmentation
+# Training Pure Model (with Data Augmentation)
 
  `python DeepSpeech.py \`\
 	`--train_cudnn true \`\
