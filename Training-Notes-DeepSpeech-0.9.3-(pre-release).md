@@ -4,7 +4,7 @@
 - MITADS-Speech (Cleaned): 349h
 
 
-## # Generate MITADS-Speech Dataset: 
+## Generate MITADS-Speech Dataset: 
 
 `# run importers (80G space are required)`\
 `python evalita_importer.py  -d download_folder  -o output_csv_folder`\
@@ -23,7 +23,9 @@
 
    
 ## Download and prepare Noise Datasets (for data augmentation)
-    see this: https://gitlab.com/Jaco-Assistant/Scribosermo/-/tree/master/preprocessing#download-and-prepare-noise-data
+
+   follow these steps:
+https://gitlab.com/Jaco-Assistant/Scribosermo/-/tree/master/preprocessing#download-and-prepare-noise-data
 	
     
 # Training Pure Model (with Data Augmentation)
