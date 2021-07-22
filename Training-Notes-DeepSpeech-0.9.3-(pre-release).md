@@ -64,10 +64,7 @@ https://gitlab.com/Jaco-Assistant/Scribosermo/-/tree/master/preprocessing#downlo
 **CommonVoice Test Dataset - WER: 0.301681, CER: 0.124658, loss: 36.316822**
 	
 **MITADS-Speech Test Dataset - WER: 0.143407, CER: 0.043863, loss: 24.309088**
-	
-### 	Download Model
- https://drive.google.com/drive/folders/1wJF-YxBMZ3cbeqQqDSIAztJ-3HdUH8RQ?usp=sharing
-	
+		
 	
 # Training Transfer Learning Model (from English model 0.9.3)
 
@@ -102,9 +99,6 @@ https://gitlab.com/Jaco-Assistant/Scribosermo/-/tree/master/preprocessing#downlo
 **CommonVoice Test Dataset - WER: 0.264702, CER: 0.107798, loss: 31.233347**
 	
 **MITADS-Speech Test Dataset - WER: 0.129138, CER: 0.041630, loss: 20.446140**
-	
-  ###       Download Model
-https://drive.google.com/drive/folders/1FAXHgyWnkh4gomsw8Vl5IWnThx91wtIf?usp=sharing
-	 
+		 
 ### Scorer Model 
 Previous Version 0.8 was used
